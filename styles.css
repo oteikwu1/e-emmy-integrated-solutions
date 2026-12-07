@@ -984,6 +984,10 @@ footer {
        justify-content: left;
    }
 
+   .social-icon {
+    margin: 0 10px;
+   }
+
    .copy-write-container {
        gap: 6px;
        margin: 0;
